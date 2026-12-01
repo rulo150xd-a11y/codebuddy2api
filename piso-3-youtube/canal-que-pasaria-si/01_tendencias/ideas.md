@@ -4,17 +4,19 @@
 > Scores iniciales = estimación de arranque. La columna D (demanda) se verifica en la primera ronda de búsqueda (ver `../../investigacion_nichos.md`, sección 6).
 
 ## 🏆 TOP 3 DE HOY
+> Actualizado 2026-12-01 tras aprobar «Se derrite todo el hielo» (en producción). Próximas propuestas:
+
 | # | Idea | Ángulo | Score | Por qué |
 |---|---|---|---|---|
-| 1 | ¿Qué pasaría si el asteroide de los dinosaurios cayera hoy en el Golfo de México? | Segundo a segundo, de Mérida a Madrid | 8,8 | Tema de demanda mundial + localización perfecta (el cráter real está en Yucatán). **→ En producción (vídeo de ejemplo)** |
-| 2 | ¿Qué pasaría si se derritiera todo el hielo del planeta? | Qué ciudades hispanas quedarían bajo el agua | 8,4 | Muy localizable (Buenos Aires, Barcelona, Cancún…), mapas espectaculares |
-| 3 | ¿Qué pasaría si la Luna desapareciera esta noche? | Hora a hora | 8,2 | Clásico del formato con altísima demanda en inglés |
+| 1 | ¿Qué pasaría si la Luna desapareciera esta noche? | Hora a hora | 8,2 | Clásico del formato con altísima demanda en inglés |
+| 2 | ¿Y si los dinosaurios no se hubieran extinguido? | Cómo sería tu ciudad hoy | 8,1 | Continúa el vídeo del asteroide (CTA final) |
+| 3 | ¿Qué pasaría si la Tierra dejara de girar 1 segundo? | Vientos a 1.600 km/h | 7,8 | Ya anunciado en el CTA del vídeo del hielo |
 
 ## Banco completo
 | Idea | Ángulo | Pilar | C | D | V | A | Á | Score | Outlier | Estado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Asteroide de los dinosaurios hoy en el Golfo de México | Segundo a segundo, de Mérida a Madrid | Tierra | 9 | 9 | 10 | 7 | 9 | 8,8 | ⚪ | en producción |
-| Se derrite todo el hielo | Ciudades hispanas bajo el agua | Tierra | 9 | 8 | 9 | 7 | 8 | 8,4 | ⚪ | top3 |
+| Asteroide de los dinosaurios hoy en el Golfo de México | Segundo a segundo, de Mérida a Madrid | Tierra | 9 | 9 | 10 | 7 | 9 | 8,8 | ⚪ | listo (miniatura pendiente) · 2026-12-02 |
+| Se derrite todo el hielo | Ciudades hispanas bajo el agua | Tierra | 9 | 8 | 9 | 7 | 8 | 8,4 | ⚪ | en producción (2026-12-01) |
 | La Luna desaparece esta noche | Hora a hora | Espacio | 9 | 9 | 8 | 5 | 7 | 8,2 | ⚪ | top3 |
 | La Tierra deja de girar 1 segundo | Vientos a 1.600 km/h en el ecuador | Tierra | 9 | 8 | 9 | 4 | 7 | 7,8 | ⚪ | nueva |
 | Dejas de dormir | Día 1 a día 11 | Cuerpo | 9 | 8 | 6 | 4 | 7 | 7,3 | ⚪ | nueva |

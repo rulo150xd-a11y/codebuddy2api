@@ -3,7 +3,7 @@
 | Campo | Valor |
 |---|---|
 | Puesto | 06 · Publicación |
-| Estado | ✅ Todo preparado · ⏳ pendiente de montaje, subida y **tu clic en publicar** |
+| Estado | ✅ Equipo terminado (idea y miniatura aprobadas) · ⏳ pendiente de montaje, subida y **tu clic en publicar** |
 
 ## 1. Títulos (5 variantes)
 
@@ -88,7 +88,7 @@ triángulo de las bermudas, triangulo de las bermudas, triángulo bermudas, vuel
 - [x] Marcas de voz completas (velocidad, emoción, pausas, énfasis)
 - [x] Escenas: ningún plano repetido (registro de 52 planos verificado)
 - [x] 10 conceptos de miniatura, 1 principal + 2 reservas, hipótesis de CTR anotada
-- [ ] Miniatura principal aprobada por el usuario ← **tu decisión**
+- [x] Miniatura principal aprobada por el usuario («NUNCA VOLVIERON», 2026-12-01)
 - [x] 5 variantes de título, 1 elegida (50 caracteres, palabra clave incluida)
 - [x] Descripción con resumen, capítulos, fuentes y créditos
 - [x] Tags (14) y 3 hashtags

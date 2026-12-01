@@ -5,7 +5,7 @@
 | Puesto | 05 · Miniaturas |
 | Título que acompaña | "Qué pasó realmente en el Triángulo de las Bermudas" |
 | Regla clave | La miniatura **no repite** palabras del título: el título nombra el lugar, la miniatura pone la emoción |
-| Estado | 🚪 Pendiente de aprobación del usuario (principal + 2 reservas propuestas) |
+| Estado | ✅ Principal aprobada por el usuario el 2026-12-01: «NUNCA VOLVIERON» |
 
 ## 10 conceptos
 

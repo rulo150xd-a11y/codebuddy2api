@@ -1,0 +1,67 @@
+# 03 · Escenas — ¿Qué pasaría si se derritiera todo el hielo del planeta?
+
+| Campo | Valor |
+|---|---|
+| Puesto | `yt-animacion` |
+| Nº de escenas | 44 |
+| Duración estimada | ≈ 9:05 |
+| Planos repetidos | 0 (cada fila es una combinación única tipo + sujeto + ángulo) |
+| Escenas ⚠️ sintéticas realistas | 0 → estilo 2D estilizado. Si eliges fotorrealismo para las ciudades inundadas, marca "contenido alterado o sintético". |
+
+## Biblia visual
+- **Estilo base (añadir a cada prompt):** `2D semi-flat digital illustration, bold saturated colors on dark backgrounds, soft gradients, clean shapes, cinematic composition, 16:9`
+- **Negativo base:** `photorealistic, text, watermark, logo, gore, recognizable faces, real brand logos, low quality`
+- **Hipo (copiar literal):** `small round orange exploration probe robot (#ff7a1a) with one big glowing blue camera-eye, a thin antenna with a light on the tip and two thin mechanical arms, cute and expressive` — en este vídeo lleva un **chaleco salvavidas amarillo**.
+- **Paleta del vídeo:** azul hielo #bfe9ff · azul océano #0e4f7a · turquesa #22d3ee · arena #e9c98b · blanco nieve #f4fbff · rojo alerta #ff3b30 (ciudades que desaparecen)
+- **Contador fijo (montaje):** esquina superior izquierda "NIVEL DEL MAR +XX m"; aviso en los mapas: "Mapa aproximado".
+
+## Escenas
+
+| # | Tiempo | Guion (frase) | Plano (tipo · sujeto · ángulo/movimiento) | Prompt (+ estilo base) | Montaje / alternativa |
+|---|---|---|---|---|---|
+| 01 | 0:00-0:03 | "Buenos Aires. Barcelona. Cancún. …las tres desaparecen." | Mosaico · 3 siluetas de ciudad · cortes rápidos | three stylized skyline silhouettes side by side (obelisk city, gothic basilica city, beach hotel strip), water line rising across all three | Corte cada 1 s; contador "+0 m" en el fotograma 1 |
+| 02 | 0:03-0:12 | "…derretir todo el hielo del planeta. De golpe." | Gran plano general espacial · la Tierra con casquetes blancos · zoom in | Earth from space with bright white polar ice caps and glaciers, sunlight glinting | Destello blanco al final |
+| 03 | 0:12-0:20 | "La Antártida, Groenlandia, cada glaciar…" | Plano detalle · cubito de hielo en forma de continente derritiéndose · macro | macro of an ice cube shaped like Antarctica melting on a dark surface, droplets running | Sonido de goteo |
+| 04 | 0:20-0:28 | "…recorrer el mapa, ciudad por ciudad…" | Mapa · Hispanoamérica y España con alfileres · zoom out | dark map of the Americas and the Iberian Peninsula with glowing pins on coastal cities | Alfileres aparecen uno a uno |
+| 05 | 0:28-0:35 | "Hipo ya tiene puesto el chaleco salvavidas." | Primer plano · Hipo con chaleco · frontal, bote ligero | Hipo (descripción literal) wearing a small yellow life vest, giving a thumbs-up with a mechanical arm, sea spray | "Bip" de presentación |
+| 06 | 0:35-0:45 | "…el setenta por ciento del agua dulce del planeta está en forma de hielo." | Infografía · gota de agua dividida · aparición por sectores | big water drop icon split into sectors, the largest sector white and frosty, others blue | "≈ 70 %" en el montaje |
+| 07 | 0:45-0:58 | "…la Antártida. Más grande que Estados Unidos y México juntos…" | Infografía comparativa · siluetas de EE. UU. y México sobre la Antártida · superposición | flat white Antarctica silhouette with flat outlines of the USA and Mexico overlaid inside it, dark navy background | Etiqueta de escala |
+| 08 | 0:58-1:10 | "…más de cuatro kilómetros de espesor." | Corte transversal · capa de hielo sobre roca · paneo vertical | cross-section of a massive ice sheet over bedrock, layers of blue ice, tiny skyscraper silhouette for scale | Cota "4 km" |
+| 09 | 1:10-1:18 | "…el mar subiría unos cincuenta y ocho metros." | Primer plano · regla de marea con el agua subiendo · fijo | close-up of a tide measuring pole in the sea with numbered marks, water level climbing quickly | Contador "+58 m" |
+| 10 | 1:18-1:28 | "Groenlandia añadiría otros siete." | Plano general aéreo · glaciar de Groenlandia rompiéndose en el mar · dron lateral | aerial side view of a Greenland glacier front calving a huge block of ice into dark sea | Estruendo |
+| 11 | 1:28-1:38 | "…los Andes, los Alpes o el Himalaya, bastante menos de un metro." | Gran plano general · cordillera con glaciares pequeños · paneo lateral | wide panorama of snowy mountain peaks with small glaciers, condor silhouette | Texto "< 1 m" |
+| 12 | 1:38-1:50 | "En total, unos setenta metros… un edificio de veintitrés pisos." | Infografía comparativa · edificio de 23 pisos junto a ola · zoom out | flat illustration of a 23-storey building next to a wall of water of the same height | Contador "+70 m" |
+| 13 | 1:50-2:00 | "Y ahora, imagina el agua subiendo hasta ahí." | Contrapicado · agua subiendo por una fachada · desde la calle | low angle from a street looking up at a building facade as water climbs floor by floor | Silencio + burbujeo |
+| 14 | 2:00-2:15 | "…el hielo que ya flota… como un hielo en un vaso." | Plano detalle · vaso con hielo · lateral fijo | side view of a glass of water with an ice cube floating and a line marking the water level | El nivel no cambia al derretirse (animación) |
+| 15 | 2:15-2:30 | "Lo que importa es el hielo que está sobre tierra." | Plano medio · hielo sobre una roca dentro de un vaso · lateral | ice block resting on a stone inside a glass, melting and raising the water level line | Contraste con la escena 14 |
+| 16 | 2:30-2:40 | "Empezamos en España." | Mapa · península ibérica con costa inundada · zoom in | dark map of Spain with turquoise flooded coastal areas, faint "approximate map" corner | Contador "+70 m · ESPAÑA" |
+| 17 | 2:40-2:52 | "En Barcelona… La Sagrada Familia se queda casi en primera línea de playa." | Plano general · basílica estilizada junto a nueva costa · contrapicado | stylized silhouette of a gothic basilica with tall spires next to a new beach line, waves at its foot | Sin turistas reales |
+| 18 | 2:52-3:05 | "Valencia, Málaga y Alicante… Sevilla… bajo el agua." | Mapa · valle del Guadalquivir inundado · trazo animado | map of southern Spain showing the sea flowing up the Guadalquivir river valley inland to a city dot | Flecha del mar avanzando |
+| 19 | 3:05-3:13 | "Madrid… no tiene problema… más cerca de la playa." | Plano medio · Hipo con toalla y sombrilla en Madrid · frontal | Hipo with a beach umbrella and towel on a city square with a classic clock building, dry ground | Guiño de humor |
+| 20 | 3:13-3:25 | "En la península de Yucatán… Cancún y Mérida quedan bajo el agua." | Mapa · península de Yucatán cubierta · vista cenital | top-down map of the Yucatan peninsula mostly covered by turquoise water, two red dots fading | Contador "+70 m · CARIBE Y GOLFO" |
+| 21 | 3:25-3:35 | "Veracruz, Tampico, la costa de Tabasco: desaparecen." | Plano general lateral · puerto estilizado hundiéndose · travelling | stylized port with cranes and a lighthouse slowly submerging, viewed from the side | — |
+| 22 | 3:35-3:45 | "En La Habana, el Malecón y el centro histórico se inundan." | Plano general · malecón con coches clásicos bajo el agua · a ras de agua | water-level view of a seafront promenade with colorful colonial buildings and classic cars half underwater | Sin personas |
+| 23 | 3:45-3:52 | "Y Florida, casi entera, pasa a ser fondo marino." | Plano general submarino · palmeras bajo el agua · descenso | underwater view of palm trees and road signs on the sea floor, fish swimming among them | Burbujas |
+| 24 | 3:52-4:05 | "Cartagena de Indias… Barranquilla… Maracaibo…" | Plano general · muralla colonial con mar por encima · contrapicado | low angle of a colonial stone city wall with sea water covering its top, sentry box peeking out | Contador "+70 m · CARIBE SUR" |
+| 25 | 4:05-4:18 | "…el mar entra por la desembocadura del Amazonas… cientos de kilómetros…" | Plano aéreo cenital · selva con brazo de mar · dron avanzando | top-down aerial of dense rainforest with a wide arm of blue sea water cutting deep inland | Contador "+70 m · AMAZONAS" |
+| 26 | 4:18-4:28 | "Buenos Aires está casi toda a menos de treinta metros…" | Infografía · perfil de altura de Buenos Aires · paneo horizontal | elevation profile graphic of a flat city with an obelisk silhouette, water line drawn far above it | Línea "+70 m" |
+| 27 | 4:28-4:40 | "…la ciudad entera queda sumergida." | Plano general submarino · obelisco estilizado bajo el agua · subida lenta | underwater view of a tall white obelisk silhouette on a sunken avenue, light rays from far above | — |
+| 28 | 4:40-4:52 | "El Río de la Plata se convierte en un golfo enorme… Montevideo…" | Mapa · Río de la Plata convertido en golfo · zoom out | map of the River Plate estuary expanded into a huge gulf swallowing the flat plains | Contador "+70 m · RÍO DE LA PLATA" |
+| 29 | 4:52-5:02 | "Lima está en gran parte sobre acantilados. El Callao… desaparece." | Plano general lateral · acantilados con ciudad arriba · fijo | side view of a city on top of tall coastal cliffs, the port at the bottom underwater | Contador "+70 m · PACÍFICO" |
+| 30 | 5:02-5:10 | "Guayaquil… queda bajo el agua por completo." | Plano general picado · ciudad junto a un río cubierta · desde arriba | high angle of a riverside city grid completely covered by calm water, rooftops barely visible | — |
+| 31 | 5:10-5:18 | "…si quieres ver tu ciudad en el próximo, escríbela en los comentarios." | Plano medio · Hipo escribiendo en una libreta · frontal | Hipo writing city names in a small notebook, floating on an inflatable ring | CTA suave |
+| 32 | 5:18-5:32 | "¿Y quién gana? Las ciudades de altura… Ciudad de México… Bogotá, Quito, La Paz." | Mapa en relieve · Andes y altiplano mexicano secos · vista oblicua | oblique relief map of Latin America with high mountain areas in green-brown standing out above a much larger ocean | Etiquetas con altitudes |
+| 33 | 5:32-5:45 | "Debajo del hielo de la Antártida hay roca… un archipiélago." | Mapa · Antártida sin hielo · fundido de blanco a roca | map of Antarctica fading from white ice to a rocky archipelago with sea channels | Fundido lento |
+| 34 | 5:45-5:55 | "Una tierra nueva, que ningún ser humano ha visto jamás." | Gran plano general · costa rocosa virgen antártica · paneo lateral | wide view of bare dark rocky coastline and fjords, no ice, low sun, pristine | Música de descubrimiento |
+| 35 | 5:55-6:08 | "…la tierra… empezaría a subir lentamente, como un colchón…" | Plano detalle · colchón recuperando forma · lateral | side view of a mattress slowly rising back after a heavy block is lifted off it, simple illustration | Metáfora visual |
+| 36 | 6:08-6:22 | "…los días se alargarían un poquito… como una patinadora que abre los brazos." | Plano medio · patinadora girando abriendo brazos · cenital ligero | stylized figure skater spinning and opening her arms, motion trails, faceless | Animación del giro que se ralentiza |
+| 37 | 6:22-6:32 | "Hablamos de milésimas de segundo." | Plano detalle · cronómetro digital con milisegundos · fijo | close-up of a digital stopwatch showing milliseconds ticking, cool blue light | "+0,00X s" |
+| 38 | 6:32-6:48 | "…podría frenar las grandes corrientes que llevan calor del trópico a Europa." | Mapa animado · corriente del Atlántico debilitándose · flujo de partículas | dark Atlantic map with a red warm current flowing from the tropics to Europe, fading and slowing | Texto "LOS CIENTÍFICOS LO DISCUTEN" |
+| 39 | 6:48-7:15 | "Derretir todo el hielo… llevaría miles de años…" | Timelapse · reloj de arena con hielo · fijo | hourglass whose upper half holds ice slowly melting into water in the lower half | Texto "+5.000 años" |
+| 40 | 7:15-7:30 | "…unos cuatro milímetros al año, el doble…" | Gráfica · nivel del mar 1993-hoy · línea que crece | line chart of global sea level rising from 1993 to today, steepening curve, minimal axes | Datos de NASA en pantalla |
+| 41 | 7:30-7:50 | "Para el año 2100… entre treinta centímetros y un metro…" | Infografía · dos escenarios con flechas · aparición secuencial | two vertical bars labeled low and high scenario, blue and red, with a person silhouette for scale | Rangos del IPCC |
+| 42 | 7:50-8:10 | "…un metro de mar puede significar cientos de metros de playa menos… Miami… calles que se inundan…" | Plano general · calle inundada en día soleado · a ras de suelo | street with palm trees flooded ankle-deep under a bright sunny sky, cars driving through water | Sin rótulos de marcas |
+| 43 | 8:10-8:50 | Cliffhanger: "Hace unos veinte mil años… ciento veinte metros más bajo… se podía cruzar caminando." | Mapa · puente de Beringia emergiendo · zoom in | map of the Bering Strait as the sea level drops, revealing a wide land bridge between Asia and America, mammoth silhouettes walking | Contador baja a "−120 m" |
+| 44 | 8:50-9:05 | CTA: "¿Y si la Tierra dejara de girar…? Hipo se agarró fuerte." | Plano general · Hipo agarrado a un poste con viento lateral · contrapicado | Hipo clinging to a lamppost with both arms as strong wind blows everything sideways, Earth curve in the sky | Pantalla final 20 s: siguiente vídeo + suscribirse |
+
+**Comprobación de no repetición:** sujetos recurrentes con planos distintos — Hipo (05 primer plano frontal · 19 plano medio en plaza · 31 plano medio flotando · 44 contrapicado en poste); mapas (04 alfileres continentales · 16 España · 18 Guadalquivir · 20 Yucatán cenital · 28 Río de la Plata · 32 relieve oblicuo · 33 Antártida · 38 corriente · 43 Beringia); escenas submarinas (23 palmeras descendiendo · 27 obelisco ascendiendo). ✅
