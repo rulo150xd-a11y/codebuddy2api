@@ -4,6 +4,8 @@ Una "oficina" de agentes en carpetas para producir **1 vídeo al día** (6-10 mi
 
 Todo es local y en Markdown. **Nada se sube a YouTube sin que tú lo hagas.**
 
+> Este canal forma parte del **Piso 3 – YouTube** de la Oficina Virtual (ver `../piso-3-youtube/README.md`). Los 7 puestos también existen como subagentes (`yt-tendencias`, `yt-guionista`, …) en `.claude/agents/`.
+
 ---
 
 ## ✅ Tu checklist diario (5-10 minutos)
